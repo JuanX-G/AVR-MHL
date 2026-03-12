@@ -1,4 +1,4 @@
-#pragma once
+#ifndef GPIO_H
 
 #include <avr/io.h>
 #include <stdint.h>
@@ -25,3 +25,4 @@ void gpio_write(gpio_t *gpio, gpio_level_t level);
 gpio_level_t gpio_read(gpio_t *gpio);
 void gpio_toggle(gpio_t *gpio);
 void gpio_pullup_enable(gpio_t *gpio);
+#endif

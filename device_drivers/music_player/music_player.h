@@ -1,4 +1,4 @@
-#include "../../protocols/uart/uart.h"
+#include "../../drivers/uart/uart.h"
 #include <util/delay.h>
 #include "stdbool.h"
 
